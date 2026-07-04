@@ -38,3 +38,7 @@ htmlcov/
 output/
 *.png
 *.log
+
+# Exception: keep README chart screenshots under docs/images/
+!docs/images/
+!docs/images/*.png
