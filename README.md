@@ -1,5 +1,7 @@
 # stocktools — akshare × tushare comparison demo
 
+> **GitHub**: <https://github.com/hailuo1976/stocktools>
+
 A small, self-contained demonstration that fetches the **same financial
 indicators** from two popular Chinese-market data libraries and compares
 them side-by-side on response time, data completeness, and update
