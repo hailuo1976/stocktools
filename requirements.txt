@@ -1,0 +1,21 @@
+# Core data / HTTP
+pandas>=2.0
+requests>=2.31
+
+# Table formatting for console output
+tabulate>=0.9
+
+# Plotting (used by the visualization module)
+matplotlib>=3.7
+
+# --- Optional data sources ------------------------------------------
+# akshare: free, no token required. Install always.
+akshare>=1.14
+
+# tushare: requires a free registered token from https://tushare.pro
+# Uncomment after you have a token, or `pip install tushare` separately.
+# tushare>=1.4
+
+# yfinance: free Yahoo Finance client for US/global equities (no token).
+# Used by the cross-market comparison section.
+yfinance>=0.2.31
